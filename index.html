@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kigumi — Starting. Scaling. Transacting. Structured right.</title>
+<meta name="description" content="Proper commercial legal structuring, informed by your tax view, delivered through you. For Australian accountants.">
+<link rel="canonical" href="https://kigumi.au/">
+
+<meta property="og:title" content="Kigumi — Expert structuring, made accessible">
+<meta property="og:description" content="Commercial legal and tax structuring for Australian SMEs, delivered through their accountant.">
+<meta property="og:url" content="https://kigumi.au/">
+<meta property="og:type" content="website">
+
+<link rel="icon" type="image/svg+xml" href="assets/kigumi-mark-dark.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --brown-dark: #402a1c;
+  --brown-mid: #6b4e3e;
+  --sand: #e1bc92;
+  --sand-light: #e8d1bc;
+  --ink: #1C1C1C;
+  --grey-dark: #515151;
+  --grey-mid: #8F9290;
+  --grey-light: #F2F2F2;
+  --white: #FFFFFF;
+  --parchment: #faf5ed;
+
+  --rule: rgba(64, 42, 28, 0.12);
+  --rule-strong: rgba(64, 42, 28, 0.22);
+  --rule-on-dark: rgba(225, 188, 146, 0.18);
+
+  --display: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  --body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --measure: 66ch;
+  --container: 1240px;
+  --gutter: clamp(1.5rem, 4vw, 3rem);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--body);
+  background: var(--parchment);
+  color: var(--brown-dark);
+  line-height: 1.55;
+  font-size: 17px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  letter-spacing: -0.012em;
+  line-height: 1.1;
+  color: var(--brown-dark);
+}
+
+h1 { font-size: clamp(2.75rem, 7vw, 5.25rem); font-weight: 300; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.9rem, 4.2vw, 3rem); font-weight: 400; }
+h3 { font-size: clamp(1.2rem, 1.9vw, 1.45rem); font-weight: 600; }
+h4 { font-size: 0.95rem; font-weight: 500; font-family: var(--body); text-transform: uppercase; letter-spacing: 0.16em; color: var(--brown-mid); }
+
+p {
+  max-width: var(--measure);
+  color: var(--grey-dark);
+  line-height: 1.65;
+}
+
+strong, b { font-weight: 600; color: var(--brown-dark); }
+
+.accent {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--brown-mid);
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 1.25rem 0;
+  background: rgba(250, 245, 237, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease, padding 0.3s ease;
+}
+.nav.scrolled {
+  border-bottom-color: var(--rule);
+  padding: 0.85rem 0;
+}
+.nav-inner { display: flex; justify-content: space-between; align-items: center; }
+.logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+  transition: height 0.3s ease;
+}
+.nav.scrolled .logo-img { height: 28px; }
+.nav-links {
+  display: flex;
+  gap: 2.25rem;
+  align-items: center;
+}
+.nav-links a {
+  font-family: var(--body);
+  font-size: 0.9rem;
+  color: var(--brown-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover { color: var(--brown-mid); }
+.nav-cta {
+  font-size: 0.88rem !important;
+  padding: 0.55rem 1.25rem;
+  border: 1px solid var(--brown-dark);
+  border-radius: 2px;
+  color: var(--brown-dark) !important;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+.nav-cta:hover {
+  background: var(--brown-dark);
+  color: var(--parchment) !important;
+}
+@media (max-width: 720px) {
+  .nav-links a:not(.nav-cta) { display: none; }
+  .nav-links { gap: 0; }
+}
+
+.hero {
+  padding: 10rem 0 7rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero-accent {
+  position: absolute;
+  top: 4rem;
+  right: -18rem;
+  width: 48rem;
+  height: 48rem;
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-accent img { width: 100%; height: 100%; display: block; }
+@media (max-width: 900px) {
+  .hero-accent { right: -24rem; width: 40rem; height: 40rem; opacity: 0.04; }
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+.hero-eyebrow {
+  font-family: var(--body);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brown-mid);
+  font-weight: 500;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.hero-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 36px; height: 1px;
+  background: var(--brown-mid);
+  opacity: 0.6;
+}
+.hero h1 { margin-bottom: 1.5rem; }
+.hero h1 .line { display: block; }
+.hero-punch {
+  font-family: var(--display);
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--brown-dark);
+  max-width: 26ch;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.01em;
+}
+.hero-punch em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--brown-mid);
+}
+.hero-tagline {
+  font-family: var(--body);
+  font-size: clamp(0.98rem, 1.2vw, 1.08rem);
+  line-height: 1.6;
+  color: var(--grey-dark);
+  max-width: 46ch;
+  margin-bottom: 2.25rem;
+}
+.hero-actions {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.95rem 1.8rem;
+  background: var(--brown-dark);
+  color: var(--parchment);
+  text-decoration: none;
+  font-family: var(--body);
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 2px;
+  border: 1px solid var(--brown-dark);
+  transition: all 0.25s ease;
+}
+.btn-primary:hover {
+  background: var(--brown-mid);
+  border-color: var(--brown-mid);
+  transform: translateY(-1px);
+}
+.btn-primary svg { transition: transform 0.25s ease; }
+.btn-primary:hover svg { transform: translateX(3px); }
+.btn-ghost {
+  font-family: var(--body);
+  font-size: 0.92rem;
+  color: var(--brown-dark);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule-strong);
+  padding-bottom: 3px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.btn-ghost:hover { color: var(--brown-mid); border-color: var(--brown-mid); }
+
+.hero-visual {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 420px;
+  margin-left: auto;
+}
+.hero-visual-mark {
+  width: 100%;
+  height: auto;
+  opacity: 0.92;
+}
+@media (max-width: 900px) {
+  .hero-visual { max-width: 260px; margin: 0 auto; }
+}
+
+section { padding: 7rem 0; position: relative; }
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-family: var(--body);
+  font-size: 0.76rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brown-mid);
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+.section-label::before {
+  content: "";
+  width: 28px; height: 1px;
+  background: var(--sand);
+}
+.section-number {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 0.92rem;
+  color: var(--brown-mid);
+  margin-right: 0.4rem;
+  opacity: 0.75;
+}
+
+.problem {
+  background: var(--white);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+@media (max-width: 900px) { .problem-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+.problem h2 { margin-bottom: 0; line-height: 1.15; }
+.problem-body p {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--grey-dark);
+  margin-bottom: 1.25rem;
+}
+.problem-body p:last-child { margin-bottom: 0; }
+.problem-pull {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--brown-dark);
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--sand);
+  margin-top: 2rem;
+  max-width: 60ch;
+}
+.problem-pull cite {
+  display: block;
+  margin-top: 0.9rem;
+  font-style: normal;
+  font-family: var(--body);
+  font-weight: 500;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brown-mid);
+}
+
+.how { padding-top: 8rem; padding-bottom: 8rem; }
+.how-header { max-width: 760px; margin-bottom: 4rem; }
+.how-header p {
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: var(--grey-dark);
+  margin-top: 1.5rem;
+  max-width: 56ch;
+}
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+@media (max-width: 900px) { .how-steps { grid-template-columns: 1fr; } }
+.how-step {
+  padding: 3rem 2.5rem 3rem 0;
+  border-right: 1px solid var(--rule);
+  position: relative;
+}
+.how-step + .how-step { padding-left: 2.5rem; }
+.how-step:last-child { border-right: none; padding-right: 0; }
+@media (max-width: 900px) {
+  .how-step {
+    border-right: none !important;
+    border-bottom: 1px solid var(--rule);
+    padding: 2.5rem 0 !important;
+  }
+  .how-step:last-child { border-bottom: none; }
+}
+.how-step-num {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 2rem;
+  color: var(--brown-mid);
+  line-height: 1;
+  margin-bottom: 1.75rem;
+  display: block;
+  opacity: 0.85;
+}
+.how-step h3 { margin-bottom: 1rem; color: var(--brown-dark); }
+.how-step p {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--grey-dark);
+}
+
+.services {
+  background: var(--brown-dark);
+  color: var(--sand-light);
+  position: relative;
+  overflow: hidden;
+}
+.services-mark-accent {
+  position: absolute;
+  bottom: -14rem;
+  left: -10rem;
+  width: 36rem;
+  height: 36rem;
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 0;
+}
+.services-mark-accent img { width: 100%; height: 100%; display: block; }
+.services .container { position: relative; z-index: 1; }
+.services .section-label { color: var(--sand); }
+.services .section-label::before { background: var(--sand); opacity: 0.6; }
+.services .section-number { color: var(--sand); opacity: 0.75; }
+.services h2 { color: var(--parchment); margin-bottom: 1.5rem; }
+.services h2 .accent { color: var(--sand); }
+.services-intro {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--sand-light);
+  max-width: 62ch;
+  margin-bottom: 4.5rem;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+@media (max-width: 900px) { .services-grid { grid-template-columns: 1fr; } }
+.services-column .column-kicker {
+  font-family: var(--body);
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 0.9rem;
+  font-weight: 500;
+}
+.services-column h3 {
+  color: var(--parchment);
+  font-family: var(--display);
+  font-size: 1.55rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+.services-column p {
+  color: var(--sand-light);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+  max-width: 40ch;
+  opacity: 0.85;
+}
+.services-column { padding: 0 3rem 0 0; }
+.services-column + .services-column {
+  padding: 0 0 0 3rem;
+  border-left: 1px solid var(--rule-on-dark);
+}
+@media (max-width: 900px) {
+  .services-column { padding: 0 !important; }
+  .services-column + .services-column {
+    padding: 3rem 0 0 0 !important;
+    border-left: none;
+    border-top: 1px solid var(--rule-on-dark);
+    margin-top: 3rem;
+  }
+}
+.service-list { list-style: none; }
+.service-list li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--rule-on-dark);
+  font-size: 0.94rem;
+  display: flex;
+  gap: 0.9rem;
+  align-items: baseline;
+  color: var(--parchment);
+  line-height: 1.45;
+}
+.service-list li:last-child { border-bottom: none; }
+.service-list li::before {
+  content: "";
+  width: 5px; height: 5px;
+  flex-shrink: 0;
+  background: var(--sand);
+  transform: translateY(6px) rotate(45deg);
+}
+
+.behind {
+  background: var(--sand-light);
+  border-bottom: 1px solid var(--rule);
+  position: relative;
+  overflow: hidden;
+}
+.behind-accent {
+  position: absolute;
+  top: -8rem;
+  right: -14rem;
+  width: 42rem;
+  height: 42rem;
+  opacity: 0.08;
+  pointer-events: none;
+  z-index: 0;
+}
+.behind-accent img { width: 100%; height: 100%; display: block; }
+.behind .container { position: relative; z-index: 1; }
+.behind-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 5rem;
+  align-items: start;
+}
+@media (max-width: 900px) { .behind-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+.behind-body p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--grey-dark);
+  margin-bottom: 1.5rem;
+}
+.behind-body p:last-child { margin-bottom: 0; }
+.entity-card {
+  padding: 1.75rem 2rem;
+  background: var(--parchment);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--brown-mid);
+  margin-bottom: 1.1rem;
+}
+.entity-card:last-child { margin-bottom: 0; }
+.entity-card .entity-kicker {
+  font-family: var(--body);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brown-mid);
+  margin-bottom: 0.35rem;
+  font-weight: 500;
+  display: block;
+}
+.entity-card h4 {
+  color: var(--brown-dark);
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: -0.005em;
+  margin-bottom: 0.9rem;
+}
+.entity-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--grey-dark);
+  margin: 0;
+}
+
+.platform {
+  background: var(--parchment);
+  padding: 6.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.platform-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 5rem;
+  align-items: start;
+}
+@media (max-width: 900px) { .platform-grid { grid-template-columns: 1fr; gap: 2rem; } }
+.platform h2 {
+  font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+  line-height: 1.2;
+}
+.platform-body p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--grey-dark);
+  margin-bottom: 1.25rem;
+}
+.platform-body p:last-child { margin-bottom: 0; }
+.platform-stack {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem 2.5rem;
+  margin-top: 2.25rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--rule);
+}
+@media (max-width: 640px) { .platform-stack { grid-template-columns: 1fr; gap: 1.75rem; } }
+.stack-item dt {
+  font-family: var(--display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--brown-dark);
+  margin-bottom: 0.55rem;
+  line-height: 1.3;
+}
+.stack-item dd {
+  color: var(--grey-dark);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.contact {
+  background: var(--white);
+  padding: 8rem 0;
+}
+.contact-inner {
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: center;
+}
+.contact .section-label { justify-content: center; }
+.contact h2 { margin-bottom: 1.25rem; }
+.contact-sub {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--grey-dark);
+  margin: 0 auto 3.5rem;
+  max-width: 54ch;
+}
+.contact-form { display: grid; gap: 1.75rem; text-align: left; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; }
+@media (max-width: 640px) { .form-row { grid-template-columns: 1fr; gap: 1.75rem; } }
+.form-field label {
+  display: block;
+  font-family: var(--body);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brown-mid);
+  margin-bottom: 0.55rem;
+  font-weight: 500;
+}
+.form-field input, .form-field textarea, .form-field select {
+  width: 100%;
+  padding: 0.75rem 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rule-strong);
+  font-family: var(--body);
+  font-size: 0.98rem;
+  color: var(--brown-dark);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.form-field input:focus, .form-field textarea:focus, .form-field select:focus {
+  border-bottom-color: var(--brown-dark);
+}
+.form-field textarea { resize: vertical; min-height: 110px; }
+.form-field select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%236b4e3e' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0 center;
+  padding-right: 1.5rem;
+}
+.form-submit { margin-top: 1rem; text-align: center; }
+.form-submit button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.95rem 2.5rem;
+  background: var(--brown-dark);
+  color: var(--parchment);
+  border: 1px solid var(--brown-dark);
+  font-family: var(--body);
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.form-submit button:hover {
+  background: var(--brown-mid);
+  border-color: var(--brown-mid);
+}
+.contact-alt {
+  margin-top: 2.5rem;
+  font-size: 0.9rem;
+  color: var(--grey-dark);
+}
+.contact-alt a {
+  color: var(--brown-dark);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule-strong);
+  transition: border-color 0.2s ease;
+}
+.contact-alt a:hover { border-color: var(--brown-dark); }
+
+footer {
+  background: var(--brown-dark);
+  color: var(--sand-light);
+  padding: 4rem 0 2.5rem;
+  font-family: var(--body);
+  font-size: 0.88rem;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+@media (max-width: 720px) { .footer-inner { grid-template-columns: 1fr; gap: 2rem; } }
+.footer-brand .logo-img { height: 34px; margin-bottom: 1.25rem; }
+.footer-brand p {
+  color: var(--sand-light);
+  line-height: 1.6;
+  max-width: 40ch;
+  opacity: 0.82;
+}
+.footer-col h5 {
+  font-family: var(--body);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 1.1rem;
+  font-weight: 500;
+}
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 0.6rem; }
+.footer-col a {
+  color: var(--sand-light);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  opacity: 0.85;
+}
+.footer-col a:hover { color: var(--sand); opacity: 1; }
+.footer-bottom {
+  border-top: 1px solid var(--rule-on-dark);
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: rgba(225, 188, 146, 0.55);
+  flex-wrap: wrap;
+  gap: 1rem;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.9s cubic-bezier(0.2, 0.6, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.6, 0.2, 1);
+  }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  .hero-eyebrow, .hero h1, .hero-punch, .hero-tagline, .hero-actions, .hero-visual {
+    opacity: 0;
+    animation: riseIn 0.95s cubic-bezier(0.2, 0.6, 0.2, 1) forwards;
+  }
+  .hero-eyebrow { animation-delay: 0.1s; }
+  .hero h1 { animation-delay: 0.2s; }
+  .hero-punch { animation-delay: 0.32s; }
+  .hero-tagline { animation-delay: 0.44s; }
+  .hero-actions { animation-delay: 0.56s; }
+  .hero-visual { animation-delay: 0.4s; }
+}
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" aria-label="Kigumi home">
+      <img src="assets/kigumi-logo-dark.svg" alt="Kigumi" class="logo-img">
+    </a>
+    <div class="nav-links">
+      <a href="#problem">The problem</a>
+      <a href="#how">How it works</a>
+      <a href="#services">What we do</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-accent" aria-hidden="true">
+    <img src="assets/kigumi-mark-dark.svg" alt="">
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow">For Australian accountants — the trusted advisers</div>
+      <h1>
+        <span class="line">Starting. Scaling. Transacting.</span>
+        <span class="line accent">Structured right.</span>
+      </h1>
+      <p class="hero-punch">The lawyer your clients needed but didn't engage. <em>Now on your team.</em></p>
+      <p class="hero-tagline">
+        Proper commercial legal structuring. Informed by your tax view. Delivered through you.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          Partner with Kigumi
+          <svg width="16" height="10" viewBox="0 0 16 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 5h13m0 0L10 1m4 4l-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <a href="#how" class="btn-ghost">How it works</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <img src="assets/kigumi-mark-dark.svg" alt="" class="hero-visual-mark">
+    </div>
+  </div>
+</section>
+
+<section class="problem" id="problem">
+  <div class="container">
+    <div class="section-label"><span class="section-number">01.</span> The problem</div>
+    <div class="problem-grid">
+      <div class="reveal">
+        <h2>Your clients deserve a proper commercial structure. <span class="accent">But only get documents.</span></h2>
+      </div>
+      <div class="problem-body reveal">
+        <p>The alternative is that the accountant diagnoses the structuring problem, downloads a document, and has a crack at filling in the blanks. Strictly, the accountant cannot provide legal advice. In practice, most do, and they absorb the risk without charging for it.</p>
+        <p>A commercial law firm would do the job properly. For most clients, the time, the cost, and the dislocation of leaving their accountant's office make that referral unrealistic.</p>
+        <div class="problem-pull">
+          "Accountants' clients may only encounter these requirements once every now and then. That's what Kigumi is for."
+          <cite>Electra Frost — Public Accountant 25+ years, Kigumi Co-founder</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="container">
+    <div class="section-label"><span class="section-number">02.</span> How Kigumi works</div>
+    <div class="how-header reveal">
+      <h2>Collaboration. <span class="accent">Not referral.</span></h2>
+      <p>You keep the client. We bring the lawyer.</p>
+    </div>
+    <div class="how-steps">
+      <div class="how-step reveal">
+        <span class="how-step-num">i.</span>
+        <h3>The meeting</h3>
+        <p>You meet your client, in person or on Zoom, Teams or Meet. The conversation is recorded with consent. The transcript becomes the brief, with your tax view attached.</p>
+      </div>
+      <div class="how-step reveal">
+        <span class="how-step-num">ii.</span>
+        <h3>The structuring</h3>
+        <p>An admitted Australian commercial lawyer works the problem. A short call with your client completes the brief and confirms instructions. The legal structure is built around your tax view, not at odds with it. A TPB-registered Chartered Tax Adviser is brought in where you flag a specialist tax question.</p>
+      </div>
+      <div class="how-step reveal">
+        <span class="how-step-num">iii.</span>
+        <h3>The delivery</h3>
+        <p>A short letter of advice: here is the problem, here is the structure, here is the recommendation. A tax opinion letter where flagged. Registrations and agreements drafted and executed. Documents signed and delivered. For you, a tidy client onboarded — with an obligations calendar and draft services agreement ready for you to price for your client.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="services-mark-accent" aria-hidden="true">
+    <img src="assets/kigumi-mark-sand.svg" alt="">
+  </div>
+  <div class="container">
+    <div class="section-label"><span class="section-number">03.</span> What we do</div>
+    <h2>Structuring. <span class="accent">And the corporate housekeeping.</span></h2>
+    <p class="services-intro">
+      Kigumi is structuring, first. The ongoing corporate work that keeps the structure clean sits alongside it, on the same platform.
+    </p>
+
+    <div class="services-grid">
+      <div class="services-column reveal">
+        <div class="column-kicker">Core</div>
+        <h3>Commercial legal and tax structuring</h3>
+        <p>Specialist legal work, informed by your tax view from the outset.</p>
+        <ul class="service-list">
+          <li>Company formation and founder structuring</li>
+          <li>Discretionary and unit trust establishment</li>
+          <li>Shareholders and unitholders agreements</li>
+          <li>Employee share option plans and equity structuring</li>
+          <li>CGT-free rollovers and intellectual property transfers</li>
+          <li>Asset protection and succession structures</li>
+          <li>Business sale, purchase and transfer agreements</li>
+          <li>Capital raising, equity subscriptions and investor terms</li>
+          <li>Restructures, reorganisations and group simplification</li>
+        </ul>
+      </div>
+
+      <div class="services-column reveal">
+        <div class="column-kicker">Corporate housekeeping</div>
+        <h3>Corporate and compliance, handled</h3>
+        <p>The administrative work most accountants would prefer not to own.</p>
+        <ul class="service-list">
+          <li>ASIC agent and corporate secretarial services</li>
+          <li>Company registration and ongoing ASIC lodgements</li>
+          <li>Annual reviews, director changes, and share transactions</li>
+          <li>Resident director services for offshore-owned entities</li>
+          <li>AUSTRAC AML/KYC CDD, with Tranche 2 support for accountants</li>
+          <li>Obligations calendars and ready-made annual services proposals</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="behind">
+  <div class="behind-accent" aria-hidden="true">
+    <img src="assets/kigumi-mark-dark.svg" alt="">
+  </div>
+  <div class="container">
+    <div class="section-label"><span class="section-number">04.</span> Behind the platform</div>
+    <div class="behind-grid">
+      <div class="reveal">
+        <h2>Kigumi is the workspace. <span class="accent">The work is done by licensed practitioners.</span></h2>
+        <div class="behind-body" style="margin-top: 2rem;">
+          <p>Kigumi Solutions runs the platform, hosts the workspace, and does the AUSTRAC AML/KYC CDD. It is not a law firm and not a tax practice. The legal and tax work is done by regulated practitioners in their own firms, under their own professional indemnity.</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="entity-card">
+          <span class="entity-kicker">Legal</span>
+          <h4>Consulta Mirabilis Pty Ltd</h4>
+          <p>Incorporated Legal Practice. Simon Owen, commercial solicitor. The head legal practice on the platform. Additional specialist lawyers available where the matter calls for them.</p>
+        </div>
+        <div class="entity-card">
+          <span class="entity-kicker">Specialist tax</span>
+          <h4>TPB-registered Chartered Tax Adviser</h4>
+          <p>A second opinion to back your tax position, or the tax opinion where you are not the tax agent on the file. Engaged only when you flag it.</p>
+        </div>
+        <div class="entity-card">
+          <span class="entity-kicker">Platform</span>
+          <h4>Kigumi Solutions Pty Ltd</h4>
+          <p>The workspace. AUSTRAC AML/KYC CDD done in-house. Perth-registered. Where accountant, lawyer and tax specialist work on the same matter.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="platform">
+  <div class="container">
+    <div class="section-label"><span class="section-number">05.</span> The platform</div>
+    <div class="platform-grid">
+      <div class="reveal">
+        <h2>Built quiet. <span class="accent">Built to work.</span></h2>
+      </div>
+      <div class="platform-body reveal">
+        <p>Kigumi is brought into the matter at your invitation. With your client's authorisation, the conversation is recorded and shared with us so Kigumi's lawyers can come back with a recommended scope of legal advice and structure. Your client sees the recommendation and the quote before deciding whether to engage.</p>
+        <dl class="platform-stack">
+          <div class="stack-item">
+            <dt>Your meeting. Our prompts.</dt>
+            <dd>Structured prompts help you ask the right things, so the lawyer has most of what they need from the recording. A short follow-up call with your client completes the brief, and the quote comes back quickly.</dd>
+          </div>
+          <div class="stack-item">
+            <dt>Your browser. Their consent.</dt>
+            <dd>Kigumi engages only once your client verbally authorises the conversation to be recorded and shared.</dd>
+          </div>
+          <div class="stack-item">
+            <dt>Your recording. Between us.</dt>
+            <dd>The conversation is recorded by you and shared with us to work from. No bots or third-party meeting transcription tools required.</dd>
+          </div>
+          <div class="stack-item">
+            <dt>Your matter. Our compliance.</dt>
+            <dd>AUSTRAC AML/KYC customer due diligence is conducted on our side and the outcome shared with you.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-inner">
+    <div class="section-label"><span class="section-number">06.</span> Partner with Kigumi</div>
+    <h2>Bring a matter. <span class="accent">See how it works.</span></h2>
+    <p class="contact-sub">Kigumi is in closed partnership with a small number of Australian accounting practices. If you have a structuring matter that would benefit, we would like to hear from you.</p>
+
+    <!-- TODO before launch: replace REPLACE_WITH_FORMSPREE_ID with the real Formspree form ID from formspree.io -->
+    <form class="contact-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="firm">Firm</label>
+          <input type="text" id="firm" name="firm" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-field">
+          <label for="role">Your role</label>
+          <select id="role" name="role" required>
+            <option value="">Select...</option>
+            <option>Sole practitioner</option>
+            <option>Partner or director</option>
+            <option>Senior accountant</option>
+            <option>AFSL holder</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="matter">The matter, briefly</label>
+        <textarea id="matter" name="matter" placeholder="A sentence or two is enough. We will come back to you."></textarea>
+      </div>
+      <input type="hidden" name="_subject" value="New Kigumi enquiry">
+      <div class="form-submit">
+        <button type="submit">
+          Send enquiry
+          <svg width="16" height="10" viewBox="0 0 16 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 5h13m0 0L10 1m4 4l-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+      </div>
+    </form>
+
+    <p class="contact-alt">Or write directly: <a href="mailto:hello@kigumi.au">hello@kigumi.au</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/kigumi-logo-sand.svg" alt="Kigumi" class="logo-img">
+        <p>Proper commercial legal structuring. Delivered through your accountant.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="#problem">The problem</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#services">What we do</a></li>
+          <li><a href="#contact">Partner with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hello@kigumi.au">hello@kigumi.au</a></li>
+          <li>Perth, Western Australia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Kigumi Solutions Pty Ltd. All rights reserved.</div>
+      <div>Legal services provided by Consulta Mirabilis Pty Ltd. Specialist tax services provided by a TPB-registered Chartered Tax Adviser.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 10) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+});
+
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
